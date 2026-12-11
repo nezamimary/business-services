@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Industrial Project Portfolio | Masoud Nezami</title><meta name="description" content="Chronological archive of Masoud Nezami’s industrial project experience, including dates, countries, companies, industries, roles and responsibilities.">
+<meta name="author" content="Masoud Nezami"><meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://masoudnezami.github.io/en/projects/">
+<link rel="alternate" hreflang="fa" href="https://masoudnezami.github.io/projects/">
+<link rel="alternate" hreflang="en" href="https://masoudnezami.github.io/en/projects/">
+<link rel="alternate" hreflang="x-default" href="https://masoudnezami.github.io/projects/">
+<meta property="og:type" content="website"><meta property="og:title" content="Industrial Project Portfolio | Masoud Nezami"><meta property="og:description" content="Chronological archive of Masoud Nezami’s industrial project experience, including dates, countries, companies, industries, roles and responsibilities."><meta property="og:url" content="https://masoudnezami.github.io/en/projects/"><meta property="og:image" content="https://masoudnezami.github.io/assets/masoud-nezami.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Industrial Project Portfolio | Masoud Nezami"><meta name="twitter:description" content="Chronological archive of Masoud Nezami’s industrial project experience, including dates, countries, companies, industries, roles and responsibilities."><meta name="twitter:image" content="https://masoudnezami.github.io/assets/masoud-nezami.jpg">
+<meta name="theme-color" content="#1D356D"><link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Industrial Project Portfolio | Masoud Nezami", "url": "https://masoudnezami.github.io/en/projects/", "description": "Chronological archive of Masoud Nezami’s industrial project experience, including dates, countries, companies, industries, roles and responsibilities.", "inLanguage": "en", "about": {"@type": "Person", "name": "Masoud Nezami", "url": "https://masoudnezami.github.io/"}}</script>
+</head>
+<body class="en">
+<div class="topline"></div>
+<header class="header"><div class="container nav">
+<a class="brand" href="/en/"><span class="brand-mark">MN</span><span>MASOUD NEZAMI<small>INDUSTRIAL LEADERSHIP</small></span></a>
+<nav class="navlinks" aria-label="Main navigation"><a href="/en/">Home</a><a href="https://masoudnezami.github.io/en/projects/">Projects</a></nav>
+<div class="nav-actions"><a class="lang" href="https://masoudnezami.github.io/projects/">FA</a><a class="contact-btn" href="/en/#contact">Contact</a></div>
+</div></header>
+<main>
+<section class="portfolio-hero"><div class="container"><div class="eyebrow">INDUSTRIAL EXPERIENCE · INTERNATIONAL PROJECTS</div><h1>Industrial Project Portfolio</h1><p>Entries are ordered by end date or latest activity, newest first. Each record is based on the CV or other publishable project information.</p></div></section>
+<section class="section"><div class="container">
+<div class="portfolio-tools"><input id="projectSearch" type="search" placeholder="Search projects, companies and countries" aria-label="Search projects, companies and countries"><select id="yearFilter" aria-label="Filter by year"><option value="">All years</option></select><span class="portfolio-count" id="projectCount" aria-live="polite"></span></div>
+<div class="project-list" id="projectList"><div class="empty-state">Loading portfolio...</div></div>
+<div class="portfolio-note">Note: The supplied CV states Krones-related project work from September 2015 to September 2022 across Africa, the Middle East and Asia. It does not identify the exact country or a distinct project title for 2022, so the record remains at the documented regional level until confirmed.</div>
+<div class="add-project-guide"><h2>How to add a project</h2><p>To add a record, open <code>assets/projects.json</code> in GitHub, add a new object using the documented template, and commit the change. The portfolio page reads the file and sorts entries automatically.</p><p><a class="btn-primary" href="https://github.com/" target="_blank" rel="noopener noreferrer">Open GitHub ↗</a></p></div>
+<p><a href="/en/" class="btn-primary">Back to homepage</a></p>
+</div></section>
+</main>
+<footer class="footer"><div class="container footer-row"><span><strong>MASOUD NEZAMI</strong></span><span>Industrial Project Portfolio | Masoud Nezami</span></div></footer>
+<script>
+const LANG="en";
+const PROJECTS_URL="/assets/projects.json";
+const list=document.getElementById("projectList"), search=document.getElementById("projectSearch"), yearFilter=document.getElementById("yearFilter"), count=document.getElementById("projectCount");
+const t=(obj)=>typeof obj==="string"?obj:(obj?.[LANG]||obj?.en||"");
+const esc=(s)=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function endKey(p){return p.endDate||p.startDate||"0000-00";}
+function yearOf(p){return (p.endDate||p.startDate||"").slice(0,4);}
+function render(items){
+ const q=search.value.trim().toLowerCase(), y=yearFilter.value;
+ const filtered=items.filter(p=>{
+  const blob=[t(p.project),p.company,t(p.role),...(p.country||[]),...(p.industry||[]),t(p.description)].join(" ").toLowerCase();
+  return (!q||blob.includes(q))&&(!y||yearOf(p)===y||(p.startDate||"").startsWith(y));
+ }).sort((a,b)=>endKey(b).localeCompare(endKey(a)));
+ count.textContent=filtered.length+" records in archive";
+ if(!filtered.length){list.innerHTML='<div class="empty-state">No matching records found.</div>';return;}
+ list.innerHTML=filtered.map(p=>{
+  const date=esc(p.yearLabel||[p.startDate,p.endDate].filter(Boolean).join(" – "));
+  const countries=(p.country||[]).map(esc).join(" · ");
+  const industries=(p.industry||[]).map(esc).join(" · ");
+  const bullets=(p.responsibilities?.[LANG]||p.responsibilities?.en||[]).map(x=>'<li>'+esc(x)+'</li>').join("");
+  return `<article class="project-card"><div class="project-date"><strong>${esc(yearOf(p))}</strong>${date}</div><div><h2>${esc(t(p.project))}</h2><div class="project-company">${esc(p.company)} · ${esc(t(p.role))}</div><div class="project-meta"><span>📍 ${countries}</span><span>${industries}</span></div><p>${esc(t(p.description))}</p><details><summary>View responsibilities</summary><ul>${bullets}</ul></details></div></article>`;
+ }).join("");
+}
+fetch(PROJECTS_URL).then(r=>{if(!r.ok)throw new Error("Unable to load projects.json");return r.json();}).then(items=>{
+ items.sort((a,b)=>endKey(b).localeCompare(endKey(a)));
+ [...new Set(items.map(yearOf).filter(Boolean))].sort((a,b)=>b.localeCompare(a)).forEach(y=>{const o=document.createElement("option");o.value=y;o.textContent=y;yearFilter.appendChild(o);});
+ render(items);search.addEventListener("input",()=>render(items));yearFilter.addEventListener("change",()=>render(items));
+}).catch(()=>{list.innerHTML='<div class="empty-state">Portfolio could not be loaded. Please check assets/projects.json.</div>';count.textContent="";});
+</script>
+</body></html>
