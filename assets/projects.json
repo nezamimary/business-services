@@ -1,0 +1,134 @@
+[
+  {
+    "id": "bonifica-electrical-design",
+    "type": "experience",
+    "startDate": "2023-03",
+    "endDate": null,
+    "yearLabel": "2023 – Present",
+    "country": [
+      "Italy"
+    ],
+    "project": {
+      "en": "Railway, infrastructure and industrial electrical-design activities",
+      "fa": "فعالیت‌های طراحی برق در پروژه‌های ریلی، زیرساختی و صنعتی"
+    },
+    "company": "Bonifica S.p.A.",
+    "role": {
+      "en": "Electrical Design Engineer",
+      "fa": "مهندس طراحی برق"
+    },
+    "industry": [
+      "Railway",
+      "Infrastructure",
+      "Industrial"
+    ],
+    "description": {
+      "en": "Electrical-design activities including distribution systems, switchboards, lighting systems and technical documentation. The CV identifies Rome, Italy as the work location.",
+      "fa": "فعالیت در طراحی سیستم‌های توزیع برق، تابلوهای الکتریکی، روشنایی و مستندات فنی. محل فعالیت در رزومه رم، ایتالیا ذکر شده است."
+    },
+    "responsibilities": {
+      "en": [
+        "Electrical distribution and switchboard design support",
+        "Lighting-system design activities",
+        "Technical documentation and multidisciplinary coordination"
+      ],
+      "fa": [
+        "همکاری در طراحی سیستم‌های توزیع برق و تابلوها",
+        "فعالیت در طراحی سیستم‌های روشنایی",
+        "مستندسازی فنی و هماهنگی میان‌رشته‌ای"
+      ]
+    },
+    "visibility": "public",
+    "sourceNote": "Based on the supplied CV. No individual client/project name is stated."
+  },
+  {
+    "id": "krones-international-projects",
+    "type": "experience",
+    "startDate": "2015-09",
+    "endDate": "2022-09",
+    "yearLabel": "2015 – September 2022",
+    "country": [
+      "Africa (countries not specified)",
+      "Middle East (countries not specified)",
+      "Asia (countries not specified)"
+    ],
+    "project": {
+      "en": "International beverage, packaging and industrial production-line projects",
+      "fa": "پروژه‌های بین‌المللی خطوط تولید نوشیدنی، بسته‌بندی و تولید صنعتی"
+    },
+    "company": "Krones AG related projects",
+    "role": {
+      "en": "Field Service Engineer / Installation Supervisor / Commissioning Engineer",
+      "fa": "مهندس خدمات میدانی / سرپرست نصب / مهندس راه‌اندازی"
+    },
+    "industry": [
+      "Beverage",
+      "Packaging",
+      "Industrial production"
+    ],
+    "description": {
+      "en": "The CV describes multiple international projects and completed work in Africa, the Middle East and Asia. It does not identify the exact country, individual project title or client for September 2022.",
+      "fa": "طبق رزومه، فعالیت در چندین پروژه بین‌المللی و پروژه‌های انجام‌شده در آفریقا، خاورمیانه و آسیا بوده است. کشور دقیق، عنوان مستقل پروژه یا نام کارفرما برای سپتامبر ۲۰۲۲ در رزومه مشخص نشده است."
+    },
+    "responsibilities": {
+      "en": [
+        "Installation, positioning, wiring, testing and commissioning of production machinery",
+        "Onsite coordination with customers, contractors, operators and international teams",
+        "Troubleshooting electrical, automation, network and production equipment",
+        "Quality control, retrofit support, startup, operator training and technical handover"
+      ],
+      "fa": [
+        "نصب، جانمایی، کابل‌کشی، تست و راه‌اندازی ماشین‌آلات تولید",
+        "هماهنگی میدانی با مشتریان، پیمانکاران، اپراتورها و تیم‌های بین‌المللی",
+        "عیب‌یابی سیستم‌های برق، اتوماسیون، شبکه و تجهیزات تولید",
+        "کنترل کیفیت، پشتیبانی پروژه‌های بهسازی، شروع تولید، آموزش اپراتورها و تحویل فنی"
+      ]
+    },
+    "visibility": "public",
+    "sourceNote": "Geographic regions and work period are stated in the supplied CV; exact country and project names are not."
+  },
+  {
+    "id": "alis-dairy-processing",
+    "type": "experience",
+    "startDate": "2013-11",
+    "endDate": "2015-08",
+    "yearLabel": "November 2013 – August 2015",
+    "country": [
+      "Iran"
+    ],
+    "project": {
+      "en": "Dairy processing-line installation and commissioning",
+      "fa": "نصب و راه‌اندازی خطوط فرآوری لبنیات"
+    },
+    "company": "Alis Production Group",
+    "role": {
+      "en": "Project Engineer / Electromechanical Supervisor",
+      "fa": "مهندس پروژه / سرپرست الکترومکانیک"
+    },
+    "industry": [
+      "Food",
+      "Dairy",
+      "Process engineering"
+    ],
+    "description": {
+      "en": "Participation in installation and commissioning of dairy processing lines with equipment supplied by REDA S.p.A. and Tetra Pak. The CV identifies Mashhad, Iran.",
+      "fa": "مشارکت در نصب و راه‌اندازی خطوط فرآوری لبنیات با تجهیزات تأمین‌شده از REDA S.p.A. و Tetra Pak. محل فعالیت در رزومه مشهد، ایران ذکر شده است."
+    },
+    "responsibilities": {
+      "en": [
+        "Electromechanical installation and equipment positioning",
+        "Utility piping, pneumatic systems and stainless-steel process piping",
+        "Coordination of welding teams, contractors, technicians, suppliers and factory management",
+        "Support for hygienic installation, CIP systems and factory startup"
+      ],
+      "fa": [
+        "نصب الکترومکانیک و جانمایی تجهیزات",
+        "پایپینگ یوتیلیتی، سیستم‌های پنوماتیک و لوله‌کشی استیل فرآیندی",
+        "هماهنگی تیم‌های جوشکاری، پیمانکاران، تکنسین‌ها، تأمین‌کنندگان و مدیریت کارخانه",
+        "همکاری در نصب بهداشتی، سیستم‌های CIP و راه‌اندازی کارخانه"
+      ]
+    },
+    "visibility": "public",
+    "sourceNote": "Based on the supplied CV."
+  }
+]
